@@ -58,11 +58,11 @@ I found [this awesome system](https://makerworld.com/en/models/874354-couch-sofa
 
 First the cupholder, the original model was not wide enough and had an odd shape. I just wanted a simple cylinder with a cut-out that would fit any of my mugs. The original model looked like this 
 
-![Original cup holder](assets/img/2026-10-24-3d-modelling-agent/cup-holder-original.png)
+![Original cup holder](/assets/img/2026-10-24-3d-modelling-agent/cup-holder-original.png)
 
 My modified model, after a couple of iterations before printing turned out like so.
 
-![Modified cup holder](assets/img/2026-10-24-3d-modelling-agent/cup-holder-modified.png)
+![Modified cup holder](/assets/img/2026-10-24-3d-modelling-agent/cup-holder-modified.png)
 
 I gave the LLM the original STL and described that changes I'd like to see. It recreated it and applied the changes and I iterated on those changes a bit, as I went. The center hole is a decorative carry-over from the original while the 4 holes surrounding it are meant for screws to go into a separate hexagonal part that fits into a honeycomb-like surface. After printing I found that the spacing of the mounting holes got a little messed up and didn't properly align with the honeycomb surface. I didn't want to waste more time printing so after a bit of fiddling I was able to make it work with just two hexagonal mounts. This could have been avoided with the HSW skill, but like I said, I didn't have that at the time. This first test was a pilot and I still count it as a success.
 
@@ -72,7 +72,7 @@ Finally, I wanted some cable clips to hold my charging cables. I found [this gre
 
 I'm very pleased with final result. You can see all three models in action here.
 
-![Modified cup holder](assets/img/2026-10-24-3d-modelling-agent/armrest-final.png)
+![Modified cup holder](/assets/img/2026-10-24-3d-modelling-agent/armrest-final.png)
 
 ### Tablet holder
 
@@ -82,15 +82,15 @@ This is where I wanted to try a new approach. I drew some blueprints with measur
 
 This is what the blueprints looked like
 
-![blueprint-1](assets/img/2026-10-24-3d-modelling-agent/blueprint-1.png)
-![blueprint-1](assets/img/2026-10-24-3d-modelling-agent/blueprint-2.png)
-![blueprint-1](assets/img/2026-10-24-3d-modelling-agent/blueprint-3.png)
+![blueprint-1](/assets/img/2026-10-24-3d-modelling-agent/blueprint-1.png)
+![blueprint-1](/assets/img/2026-10-24-3d-modelling-agent/blueprint-2.png)
+![blueprint-1](/assets/img/2026-10-24-3d-modelling-agent/blueprint-3.png)
 
 And here's the printed result in action. 
 
-![table-stand-1](assets/img/2026-10-24-3d-modelling-agent/tablet-stand-1.jpeg)
+![table-stand-1](/assets/img/2026-10-24-3d-modelling-agent/tablet-stand-1.jpeg)
 
-![table-stand-1](assets/img/2026-10-24-3d-modelling-agent/tablet-stand-2.jpeg)
+![table-stand-1](/assets/img/2026-10-24-3d-modelling-agent/tablet-stand-2.jpeg)
 ### Laptop stand
 Likewise I needed a similar stand for my laptop since I have all of my effects routed through it. I carry an expression pedal with an audio interface in a wooden box that I've made. However when I'm at rehearsal or on stage I don't have any proper place to put my laptop on. For the longest time I've wanted to design a stand that I could place on top of the box when it is open. I also wanted to be able to fold it or take it apart and fit in the box so I can carry it with me easily.
 
@@ -102,32 +102,32 @@ This is the only part where I measured token usage out of interest. I don't have
 
 This is what it looks like disassembled:
 
-![laptop-stand-1](assets/img/2026-10-24-3d-modelling-agent/laptop-stand-1.jpeg)
+![laptop-stand-1](/assets/img/2026-10-24-3d-modelling-agent/laptop-stand-1.jpeg)
 
 This is that rotating leg that sits on the box wall I was talking about earlier:
 
-![laptop-stand-1](assets/img/2026-10-24-3d-modelling-agent/laptop-stand-3.gif)
+![laptop-stand-1](/assets/img/2026-10-24-3d-modelling-agent/laptop-stand-3.gif)
 
 This is how it's installed on the box:
 
-![laptop-stand-1](assets/img/2026-10-24-3d-modelling-agent/laptop-stand-2.jpeg)
+![laptop-stand-1](/assets/img/2026-10-24-3d-modelling-agent/laptop-stand-2.jpeg)
 
 The whole set up, fully assembled:
-![laptop-stand-1](assets/img/2026-10-24-3d-modelling-agent/laptop-stand-4.jpeg)
+![laptop-stand-1](/assets/img/2026-10-24-3d-modelling-agent/laptop-stand-4.jpeg)
 
-![laptop-stand-1](assets/img/2026-10-24-3d-modelling-agent/laptop-stand-5.jpeg)
+![laptop-stand-1](/assets/img/2026-10-24-3d-modelling-agent/laptop-stand-5.jpeg)
 ## MIDI Foot Switch Enclosure
 One of the last parts I've made with this was an enclosure for a custom MIDI foot switch. This is a pretty simple model in theory but what was interesting about this one was the technique I chose to use while making it. Instead of drawing a blueprint or taking any measurements, this time I found 3d models of the electronic parts that I planned to use and simply fed those to the agent for test fits. All I had to do was describe how I wanted them to be laid out. This was a bit of an iterative process as well, but mostly because I didn't really know what I wanted at the start and it took me a while to arrive on a design that I liked. 
 
-![table-stand-1](assets/img/2026-10-24-3d-modelling-agent/midi-controller-enclosure-1.jpeg)
+![table-stand-1](/assets/img/2026-10-24-3d-modelling-agent/midi-controller-enclosure-1.jpeg)
 
 You can see the result above. Inside is an ESP32 board along with two SPDT foot switch buttons. I wrote the firmware with the help of Claude and soldered everything together once I confirmed it was all working. This was made in two parts, the enclosure box, and a bottom plate attached with some screws.
 
 During the development process it used x-ray or cross section views into the model for test fits and making sure that everything is in the right place. You can see some examples below.
 
-![midi-controller-enclosure-2](assets/img/2026-10-24-3d-modelling-agent/midi-controller-enclosure-2.png)
+![midi-controller-enclosure-2](/assets/img/2026-10-24-3d-modelling-agent/midi-controller-enclosure-2.png)
 
-![midi-controller-enclosure-3](assets/img/2026-10-24-3d-modelling-agent/midi-controller-enclosure-3.png)
+![midi-controller-enclosure-3](/assets/img/2026-10-24-3d-modelling-agent/midi-controller-enclosure-3.png)
 
 Overall, this technique results in a very simple workflow, assuming you can find the parts that you're working with. I was able to find both [the board](https://grabcad.com/library/ws-esp32-s3-zero-1) and [the foot switch](https://grabcad.com/library/momentary-footswitch-1) on [GrabCAD](https://grabcad.com). The foot switch model was slightly taller than my actual component but it still worked well enough. This design worked so well my dad asked me for two copies for himself, one for gigging/rehearsing and one for practicing at home.
 ## Conclusion
