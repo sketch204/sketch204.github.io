@@ -116,7 +116,7 @@ The whole set up, fully assembled:
 ![laptop-stand-1](/assets/img/2026-10-24-3d-modelling-agent/laptop-stand-4.jpeg)
 
 ![laptop-stand-1](/assets/img/2026-10-24-3d-modelling-agent/laptop-stand-5.jpeg)
-## MIDI Foot Switch Enclosure
+### MIDI Foot Switch Enclosure
 One of the last parts I've made with this was an enclosure for a custom MIDI foot switch. This is a pretty simple model in theory but what was interesting about this one was the technique I chose to use while making it. Instead of drawing a blueprint or taking any measurements, this time I found 3d models of the electronic parts that I planned to use and simply fed those to the agent for test fits. All I had to do was describe how I wanted them to be laid out. This was a bit of an iterative process as well, but mostly because I didn't really know what I wanted at the start and it took me a while to arrive on a design that I liked. 
 
 ![table-stand-1](/assets/img/2026-10-24-3d-modelling-agent/midi-controller-enclosure-1.jpeg)
